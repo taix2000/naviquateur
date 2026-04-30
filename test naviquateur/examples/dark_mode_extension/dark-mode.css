@@ -1,0 +1,51 @@
+/* dark-mode.css - Styles injectés pour le dark mode */
+
+:root {
+    --bg-color: #1a1a1a;
+    --text-color: #e0e0e0;
+    --link-color: #4491ff;
+    --border-color: #333;
+    --shadow-color: rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode,
+html.dark-mode {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    filter: invert(1) hue-rotate(180deg);
+}
+
+body.dark-mode img,
+body.dark-mode img,
+body.dark-mode video {
+    filter: invert(1) hue-rotate(180deg);
+}
+
+body.dark-mode a {
+    color: var(--link-color);
+}
+
+body.dark-mode code,
+body.dark-mode pre {
+    background-color: #2a2a2a !important;
+    color: #e0e0e0 !important;
+    border-color: var(--border-color) !important;
+}
+
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+    background-color: #2a2a2a;
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+
+body.dark-mode button {
+    background-color: #3a3a3a;
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+
+body.dark-mode button:hover {
+    background-color: #4a4a4a;
+}
